@@ -1,6 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  modules: ['@nuxt/ui', '@pinia/nuxt', '@nuxt/image'],
+  modules: ['@nuxt/ui', '@pinia/nuxt', '@nuxt/image', '@vueuse/motion/nuxt'],
   image:{
     format: ['webp']
   },

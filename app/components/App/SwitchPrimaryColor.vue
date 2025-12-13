@@ -1,7 +1,7 @@
 <template>
     <ClientOnly>
         <UDropdownMenu :items="items">
-            <UButton aria-label="button to switch theme dark to light" variant="link" color="primary" size="lg"
+            <UButton aria-label="button to switch theme dark to light" variant="link" color="neutral" size="xs"
                 icon="i-lucide-palette" class="cursor-pointer" />
             <template #colors>
                 <div class="relative z-40 grid w-full grid-cols-5">
@@ -15,7 +15,7 @@
                                 <UButton variant="link" @click.stop.prevent="setPrimaryColor(color)"
                                     class="cursor-pointer">
                                     <span class="inline-block size-4 rounded-full"
-                                        :class="`bg-[var(--color-light)] dark:bg-[var(--color-dark)]`" :style="{
+                                        :class="`bg-(--color-light) dark:bg-(--color-dark)`" :style="{
                                             '--color-light': `var(--color-${color}-400)`,
                                             '--color-dark': `var(--color-${color}-500)`
                                         }" />
@@ -37,7 +37,7 @@
                                 <UButton v-if="color === 'neutral'" variant="link" square
                                     @click.stop.prevent="setNeutralColor(color)" class="cursor-pointer">
                                     <span class="inline-block size-4 rounded-full"
-                                        :class="`bg-[var(--color-light)] dark:bg-[var(--color-dark)]`" :style="{
+                                        :class="`bg-(--color-light) dark:bg-(--color-dark)`" :style="{
                                             '--color-light': `var(--ui-color-${color}-400)`,
                                             '--color-dark': `var(--ui-color-${color}-500)`
                                         }" />
@@ -45,7 +45,7 @@
                                 <UButton v-else variant="link" square @click.stop.prevent="setNeutralColor(color)"
                                     class="cursor-pointer">
                                     <span class="inline-block size-4 rounded-full"
-                                        :class="`bg-[var(--color-light)] dark:bg-[var(--color-dark)]`" :style="{
+                                        :class="`bg-(--color-light) dark:bg-(--color-dark)`" :style="{
                                             '--color-light': `var(--color-${color}-400)`,
                                             '--color-dark': `var(--color-${color}-500)`
                                         }" />

@@ -19,7 +19,7 @@ const toaster = { expand: false }
 useFaviconFromTheme()
 
 
-const color = computed(() => colorMode.value === 'dark' ? (colors as any)[appConfig.ui.colors.neutral][900] : 'white')
+const color = computed(() => colorMode.value === 'dark' ? (colors as any)[appConfig.ui.colors.neutral][950] : 'white')
 
 
 useHead({
@@ -35,7 +35,7 @@ useHead({
   link: [
     {
       rel: 'icon',
-      type: 'image/svg+xml',
+      type: 'image/svg+xml',  
       href: '/icon.svg'
     }
   ]
